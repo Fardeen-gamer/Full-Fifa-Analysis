@@ -1,0 +1,17 @@
+# Dataset Information
+
+The project uses publicly available FIFA World Cup datasets.
+
+Files
+
+- WorldCupMatches.csv
+- WorldCups.csv
+- FIFA Rankings.csv
+
+Cleaning
+
+- Missing values handled
+- Team names standardized
+- Country names normalized
+- Duplicate records removed
+- Additional engineered features created
