@@ -118,7 +118,8 @@ Images/
 
 ## 📸 Dashboard Preview
 
-(<img width="1179" height="786" alt="WhatsApp Image 2026-06-29 at 5 23 20 PM" src="https://github.com/user-attachments/assets/728d3c9d-739b-4b1c-bf0c-c9aa5413e7f4" />
+(<img width="1536" height="1024" alt="ChatGPT Image Jul 9, 2026, 09_05_34 PM" src="https://github.com/user-attachments/assets/fd4c85f2-7c6c-4c4f-af30-77af2167048a" />
+
 )
 
 ---
